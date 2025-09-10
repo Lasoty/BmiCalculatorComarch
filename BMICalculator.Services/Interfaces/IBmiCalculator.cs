@@ -1,7 +1,6 @@
-﻿namespace BMICalculator.Services.Interfaces
+﻿namespace BMICalculator.Services.Interfaces;
+
+public interface IBmiCalculator
 {
-    public interface IBmiCalculator
-    {
-        double CalculateBmi(double weight, double height);
-    }
+    double CalculateBmi(double weight, double height);
 }

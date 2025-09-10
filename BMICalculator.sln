@@ -11,6 +11,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BMICalculator.Model", "BMIC
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{BC34A23B-F801-45CC-9A78-FC79EE9F7861}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BMICalculator.UnitTests", "Tests\BMICalculator.UnitTests\BMICalculator.UnitTests.csproj", "{C108708D-23AC-44BD-9163-DDEA9D04FD42}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,9 +31,16 @@ Global
 		{ABF98B67-825C-4EE5-BDD4-A9FA66AC3C96}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ABF98B67-825C-4EE5-BDD4-A9FA66AC3C96}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{ABF98B67-825C-4EE5-BDD4-A9FA66AC3C96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C108708D-23AC-44BD-9163-DDEA9D04FD42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C108708D-23AC-44BD-9163-DDEA9D04FD42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C108708D-23AC-44BD-9163-DDEA9D04FD42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C108708D-23AC-44BD-9163-DDEA9D04FD42}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C108708D-23AC-44BD-9163-DDEA9D04FD42} = {BC34A23B-F801-45CC-9A78-FC79EE9F7861}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {BB151369-48C7-410E-A642-8A4510F9D576}
